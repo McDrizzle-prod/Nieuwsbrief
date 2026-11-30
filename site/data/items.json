@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:31:58Z",
+ "generated": "2026-11-30T15:42:28Z",
  "items": [
   {
    "id": "96745eb7d20e07a3",
@@ -5492,32 +5492,6 @@
    "score": 6,
    "first_seen": "2026-10-05T09:18:55Z",
    "date": "2024-12-04"
-  },
-  {
-   "id": "fd83eb0b198e328e",
-   "title": "Your feedback wanted on new round of Implementing Acts",
-   "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/841679016/Your+feedback+wanted+on+new+round+of+Implementing+Acts",
-   "summary": "",
-   "published": "2024-11-29",
-   "source": "ec-eudi-wallet-nieuws",
-   "source_name": "EU Digital Identity Wallet – nieuws (Commissie)",
-   "category": "eu-commissie",
-   "topics": [
-    "eudi"
-   ],
-   "topic_hits": {},
-   "moza": [
-    {
-     "thema": "verplichtingen",
-     "termen": [
-      "Implementing Acts"
-     ]
-    }
-   ],
-   "moza_level": "middel",
-   "score": 6,
-   "first_seen": "2026-10-05T09:18:55Z",
-   "date": "2024-11-29"
   }
  ]
 }
