@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T03:58:22Z",
+ "generated": "2026-12-04T05:20:40Z",
  "items": [
   {
    "id": "96745eb7d20e07a3",
@@ -2836,9 +2836,10 @@
    "summary": "",
    "published": "2026-04-07",
    "source": "eurlex-eidas",
-   "source_name": "EUR-Lex – handelingen op basis van eIDAS (Verordening 910/2014)",
+   "source_name": "EUR-Lex – documenten over wallets",
    "category": "eu-wetgeving",
    "topics": [
+    "ebw",
     "eudi"
    ],
    "topic_hits": {
@@ -2870,7 +2871,7 @@
     }
    ],
    "moza_level": "hoog",
-   "score": 8,
+   "score": 11,
    "first_seen": "2026-10-05T09:18:55Z",
    "date": "2026-04-07"
   },
