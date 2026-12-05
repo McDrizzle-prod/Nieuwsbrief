@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:20:40Z",
+ "generated": "2026-12-05T13:28:30Z",
  "evenementen": [
   {
    "id": "1e29502f6720e5a3",
@@ -59,8 +59,42 @@
    },
    "moza": [],
    "moza_level": "laag",
-   "last_seen": "2026-12-04T05:20:40Z",
+   "last_seen": "2026-12-05T13:28:30Z",
    "first_seen": "2026-11-14T11:36:16Z"
+  },
+  {
+   "id": "3315e1611c47a009",
+   "title": "Commissiedebat: Bestrijding witwassen en terrorismefinanciering",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09191",
+   "start": "2027-01-13T10:00:00+01:00",
+   "end": "2027-01-13T13:00:00+01:00",
+   "location": "Tweede Kamer, Den Haag",
+   "online": false,
+   "summary": "Commissiedebat van de vaste commissie voor Financiën.",
+   "fragment": "Reactie op verzoek commissie over de brand brief van Privacy First over verplichtstelling Europese digitale identiteit bij banken.",
+   "source": "tweede-kamer-activiteiten",
+   "source_name": "Tweede Kamer – debatten en rondetafelgesprekken",
+   "category": "nl-overheid",
+   "priority": 1,
+   "wallets": [
+    "eudi"
+   ],
+   "topic_hits": {
+    "eudi": [
+     "Europese digitale identiteit"
+    ]
+   },
+   "moza": [
+    {
+     "thema": "verplichtingen",
+     "termen": [
+      "verplichtstelling"
+     ]
+    }
+   ],
+   "moza_level": "middel",
+   "last_seen": "2026-12-05T13:28:30Z",
+   "first_seen": "2026-12-05T13:28:30Z"
   }
  ]
 }
