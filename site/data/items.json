@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:28:30Z",
+ "generated": "2026-12-06T13:40:49Z",
  "items": [
   {
    "id": "96745eb7d20e07a3",
@@ -5326,30 +5326,6 @@
    "score": 3,
    "first_seen": "2026-10-05T09:18:55Z",
    "date": "2024-12-19"
-  },
-  {
-   "id": "e145e9490f9a17f6",
-   "title": "The European Commission explains how EU Digital Identity Wallets are empowering businesses at this years Web Summit",
-   "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/848625712/The+European+Commission+explains+how+EU+Digital+Identity+Wallets+are+empowering+businesses+at+this+years+Web+Summit",
-   "summary": "",
-   "published": "2024-12-05",
-   "source": "ec-eudi-wallet-nieuws",
-   "source_name": "EU Digital Identity Wallet – nieuws (Commissie)",
-   "category": "eu-commissie",
-   "topics": [
-    "eudi"
-   ],
-   "topic_hits": {
-    "eudi": [
-     "Digital Identity Wallets",
-     "Identity Wallets"
-    ]
-   },
-   "moza": [],
-   "moza_level": "laag",
-   "score": 4,
-   "first_seen": "2026-10-05T09:18:55Z",
-   "date": "2024-12-05"
   }
  ]
 }

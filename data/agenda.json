@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:28:30Z",
+ "generated": "2026-12-06T13:40:49Z",
  "evenementen": [
   {
    "id": "1e29502f6720e5a3",
@@ -59,7 +59,7 @@
    },
    "moza": [],
    "moza_level": "laag",
-   "last_seen": "2026-12-05T13:28:30Z",
+   "last_seen": "2026-12-06T13:40:49Z",
    "first_seen": "2026-11-14T11:36:16Z"
   },
   {
@@ -93,7 +93,7 @@
     }
    ],
    "moza_level": "middel",
-   "last_seen": "2026-12-05T13:28:30Z",
+   "last_seen": "2026-12-06T13:40:49Z",
    "first_seen": "2026-12-05T13:28:30Z"
   }
  ]
