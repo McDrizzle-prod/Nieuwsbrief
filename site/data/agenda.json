@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:41:05Z",
+ "generated": "2026-12-08T15:39:57Z",
  "wallets": [
   {
    "id": "eudi",
@@ -110,8 +110,8 @@
    "gevonden": 3,
    "relevant": 3,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   },
   {
    "id": "tweede-kamer-activiteiten",
@@ -128,8 +128,8 @@
    "gevonden": 1,
    "relevant": 1,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   },
   {
    "id": "digitale-overheid",
@@ -143,11 +143,11 @@
    "actief": true,
    "ok": true,
    "fout": null,
-   "gevonden": 18,
+   "gevonden": 17,
    "relevant": 1,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   },
   {
    "id": "gebruiker-centraal",
@@ -161,11 +161,11 @@
    "actief": true,
    "ok": true,
    "fout": null,
-   "gevonden": 6,
+   "gevonden": 5,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   },
   {
    "id": "staat-van-de-uitvoering",
@@ -182,8 +182,8 @@
    "gevonden": 4,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   },
   {
    "id": "europa-decentraal",
@@ -197,11 +197,11 @@
    "actief": true,
    "ok": true,
    "fout": null,
-   "gevonden": 4,
+   "gevonden": 5,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   },
   {
    "id": "kvk",
@@ -218,8 +218,8 @@
    "gevonden": 17,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   },
   {
    "id": "ecp",
@@ -236,8 +236,8 @@
    "gevonden": 1,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   },
   {
    "id": "idnext",
@@ -254,8 +254,8 @@
    "gevonden": 0,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   },
   {
    "id": "ebra",
@@ -272,8 +272,8 @@
    "gevonden": 1,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-07T15:41:05Z",
-   "laatst_succes": "2026-12-07T15:41:05Z"
+   "laatst_gecontroleerd": "2026-12-08T15:39:57Z",
+   "laatst_succes": "2026-12-08T15:39:57Z"
   }
  ]
 }
