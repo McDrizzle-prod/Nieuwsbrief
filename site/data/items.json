@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-09T18:00:37Z",
+ "generated": "2026-12-10T19:51:54Z",
  "items": [
+  {
+   "id": "baf69c21b497142c",
+   "title": "Bijgewerkt: Procedurefiche 2025/0358(COD) – European business wallets",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0358(COD)#wijziging-2026-12-10",
+   "summary": "Nieuw of gewijzigd op de pagina: EESC ESCP EUROPE · HEINÄLUOMA Eero",
+   "published": "2026-12-10",
+   "source": "ep-oeil-ebw",
+   "source_name": "Europees Parlement – Legislative Observatory 2025/0358(COD)",
+   "category": "eu-parlement",
+   "topics": [
+    "ebw"
+   ],
+   "topic_hits": {
+    "ebw": [
+     "2025/0358",
+     "business wallets"
+    ]
+   },
+   "moza": [],
+   "moza_level": "middel",
+   "score": 5,
+   "first_seen": "2026-12-10T19:51:54Z",
+   "date": "2026-12-10"
+  },
   {
    "id": "96745eb7d20e07a3",
    "title": "Launchpad 2026 readies the EUDI ecosystem for launch",
