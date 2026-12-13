@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:48:18Z",
+ "generated": "2026-12-13T19:13:33Z",
  "wallets": [
   {
    "id": "eudi",
@@ -61,8 +61,8 @@
    "gevonden": 3,
    "relevant": 3,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
-   "laatst_succes": "2026-12-12T19:48:18Z"
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
+   "laatst_succes": "2026-12-13T19:13:33Z"
   },
   {
    "id": "tweede-kamer-activiteiten",
@@ -79,8 +79,8 @@
    "gevonden": 1,
    "relevant": 1,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
-   "laatst_succes": "2026-12-12T19:48:18Z"
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
+   "laatst_succes": "2026-12-13T19:13:33Z"
   },
   {
    "id": "digitale-overheid",
@@ -97,8 +97,8 @@
    "gevonden": 11,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
-   "laatst_succes": "2026-12-12T19:48:18Z"
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
+   "laatst_succes": "2026-12-13T19:13:33Z"
   },
   {
    "id": "gebruiker-centraal",
@@ -115,8 +115,8 @@
    "gevonden": 4,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
-   "laatst_succes": "2026-12-12T19:48:18Z"
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
+   "laatst_succes": "2026-12-13T19:13:33Z"
   },
   {
    "id": "staat-van-de-uitvoering",
@@ -133,8 +133,8 @@
    "gevonden": 8,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
-   "laatst_succes": "2026-12-12T19:48:18Z"
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
+   "laatst_succes": "2026-12-13T19:13:33Z"
   },
   {
    "id": "europa-decentraal",
@@ -151,8 +151,8 @@
    "gevonden": 8,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
-   "laatst_succes": "2026-12-12T19:48:18Z"
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
+   "laatst_succes": "2026-12-13T19:13:33Z"
   },
   {
    "id": "kvk",
@@ -169,8 +169,8 @@
    "gevonden": 15,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
-   "laatst_succes": "2026-12-12T19:48:18Z"
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
+   "laatst_succes": "2026-12-13T19:13:33Z"
   },
   {
    "id": "ecp",
@@ -187,8 +187,8 @@
    "gevonden": 1,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
-   "laatst_succes": "2026-12-12T19:48:18Z"
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
+   "laatst_succes": "2026-12-13T19:13:33Z"
   },
   {
    "id": "idnext",
@@ -205,8 +205,8 @@
    "gevonden": 0,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
-   "laatst_succes": "2026-12-12T19:48:18Z"
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
+   "laatst_succes": "2026-12-13T19:13:33Z"
   },
   {
    "id": "ebra",
@@ -218,12 +218,12 @@
    "toelichting": "Vereniging van Europese handelsregisters (waaronder KVK), met bijeenkomsten over de rol van de registers in de European Business Wallet.",
    "prioriteit": 2,
    "actief": true,
-   "ok": true,
-   "fout": null,
+   "ok": false,
+   "fout": "verbinding mislukt: ConnectionError: HTTPSConnectionPool(host='ebra.be', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-13 (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
    "gevonden": 1,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-12T19:48:18Z",
+   "laatst_gecontroleerd": "2026-12-13T19:13:33Z",
    "laatst_succes": "2026-12-12T19:48:18Z"
   }
  ]
