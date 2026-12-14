@@ -1,6 +1,42 @@
 {
- "generated": "2026-12-13T19:13:33Z",
+ "generated": "2026-12-14T21:08:24Z",
  "items": [
+  {
+   "id": "a7deee19ef495c79",
+   "title": "NL Wallet: van ontwikkeling naar praktijk",
+   "url": "https://www.digitaleoverheid.nl/nieuws/nl-wallet-van-ontwikkeling-naar-praktijk/",
+   "summary": "Hoe kunnen professionals de NL Wallet gebruiken in hun dagelijkse werk? Een praktijktest in de zorg richt zich op digitaal identificeren, inloggen en ondertekenen. Het bericht NL Wallet: van ontwikkeling naar praktijk verscheen eerst op Digitale Overheid .",
+   "published": "2026-12-14T08:36:47Z",
+   "source": "digitale-overheid",
+   "source_name": "Digitale Overheid (BZK) – nieuws",
+   "category": "nl-overheid",
+   "topics": [
+    "eudi"
+   ],
+   "topic_hits": {
+    "eudi": [
+     "NL Wallet"
+    ]
+   },
+   "moza": [
+    {
+     "thema": "identiteit",
+     "termen": [
+      "inloggen"
+     ]
+    },
+    {
+     "thema": "vertrouwen",
+     "termen": [
+      "ondertekenen"
+     ]
+    }
+   ],
+   "moza_level": "middel",
+   "score": 7,
+   "first_seen": "2026-12-14T21:08:24Z",
+   "date": "2026-12-14"
+  },
   {
    "id": "3ef07fb7f3a08a26",
    "title": "European Business Wallets: Council and Parliament strike deal on digital tools to simplify interactions with public authorities",
@@ -63,6 +99,30 @@
    "score": 4,
    "first_seen": "2026-12-11T21:01:34Z",
    "date": "2026-12-11"
+  },
+  {
+   "id": "c0d87987d7bffb33",
+   "title": "Europees Parlement, European business wallets: interinstitutional negotiation",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0358(COD)#2025-0358-MEET-TRI1-2026-12-10",
+   "summary": "Procedure 2025/0358(COD).",
+   "published": "2026-12-10",
+   "source": "ep-procedure-ebw",
+   "source_name": "Europees Parlement – procedurestappen EBW (open data)",
+   "category": "eu-parlement",
+   "topics": [
+    "ebw"
+   ],
+   "topic_hits": {
+    "ebw": [
+     "2025/0358",
+     "business wallets"
+    ]
+   },
+   "moza": [],
+   "moza_level": "middel",
+   "score": 5,
+   "first_seen": "2026-12-14T21:08:24Z",
+   "date": "2026-12-10"
   },
   {
    "id": "baf69c21b497142c",
