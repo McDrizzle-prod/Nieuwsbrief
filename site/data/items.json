@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-18T10:38:58Z",
+ "generated": "2026-12-19T10:09:15Z",
  "items": [
+  {
+   "id": "fb373f87d9e1c3f5",
+   "title": "Brief regering: Europese Digitale Identiteit (EDI) stelsel",
+   "url": "https://www.tweedekamer.nl/downloads/document?id=2026D67993",
+   "summary": "",
+   "published": "2026-12-18",
+   "source": "tweede-kamer",
+   "source_name": "Tweede Kamer – Kamerstukken (open data)",
+   "category": "nl-overheid",
+   "topics": [
+    "eudi"
+   ],
+   "topic_hits": {
+    "eudi": [
+     "Europese Digitale Identiteit"
+    ]
+   },
+   "moza": [],
+   "moza_level": "laag",
+   "score": 4,
+   "first_seen": "2026-12-19T10:09:15Z",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "18ab7320923bcbe8",
+   "title": "Bijlage: Beslisnota bij Kamerbrief over Europese Digitale Identiteit (EDI) stelsel",
+   "url": "https://www.tweedekamer.nl/downloads/document?id=2026D67994",
+   "summary": "",
+   "published": "2026-12-18",
+   "source": "tweede-kamer",
+   "source_name": "Tweede Kamer – Kamerstukken (open data)",
+   "category": "nl-overheid",
+   "topics": [
+    "eudi"
+   ],
+   "topic_hits": {
+    "eudi": [
+     "Europese Digitale Identiteit"
+    ]
+   },
+   "moza": [],
+   "moza_level": "laag",
+   "score": 4,
+   "first_seen": "2026-12-19T10:09:15Z",
+   "date": "2026-12-18"
+  },
   {
    "id": "6fc8c39aacbe94e5",
    "title": "Bijgewerkt: Eerste Kamer – dossier E260004 European Business Wallets",
