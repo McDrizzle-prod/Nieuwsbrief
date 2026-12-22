@@ -233,8 +233,8 @@
    "gevonden": 10,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "ec-ebw-beleid",
@@ -251,8 +251,8 @@
    "gevonden": 0,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "ec-eudi-beleid",
@@ -269,8 +269,8 @@
    "gevonden": 0,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "ec-eudi-wallet-nieuws",
@@ -287,8 +287,8 @@
    "gevonden": 20,
    "relevant": 20,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "eu-have-your-say",
@@ -305,8 +305,8 @@
    "gevonden": 11,
    "relevant": 11,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "eurlex-eidas",
@@ -323,8 +323,8 @@
    "gevonden": 28,
    "relevant": 28,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "eurlex-titels",
@@ -338,11 +338,11 @@
    "actief": true,
    "ok": true,
    "fout": null,
-   "gevonden": 5,
-   "relevant": 5,
-   "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "gevonden": 6,
+   "relevant": 6,
+   "nieuw": 1,
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "ep-persberichten",
@@ -377,7 +377,7 @@
    "gevonden": 10,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
    "laatst_succes": "2026-10-28T10:39:24Z"
   },
   {
@@ -413,8 +413,8 @@
    "gevonden": 0,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "ep-procedure-ebw",
@@ -431,8 +431,8 @@
    "gevonden": 9,
    "relevant": 9,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "raad-persberichten",
@@ -449,8 +449,8 @@
    "gevonden": 20,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "we-build",
@@ -467,8 +467,8 @@
    "gevonden": 14,
    "relevant": 14,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "aptitude",
@@ -485,8 +485,8 @@
    "gevonden": 20,
    "relevant": 20,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "github-arf",
@@ -503,8 +503,8 @@
    "gevonden": 10,
    "relevant": 10,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "etsi-nieuws",
@@ -521,8 +521,8 @@
    "gevonden": 15,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "digitale-overheid",
@@ -539,8 +539,8 @@
    "gevonden": 10,
    "relevant": 1,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "tweede-kamer",
@@ -552,12 +552,12 @@
    "toelichting": "Kamerbrieven, verslagen en moties over wallets, eIDAS en MijnOverheid Zakelijk via de open-data-API van de Tweede Kamer.",
    "prioriteit": 1,
    "actief": true,
-   "ok": true,
-   "fout": null,
+   "ok": false,
+   "fout": "verbinding mislukt: RetryError: HTTPSConnectionPool(host='gegevensmagazijn.tweedekamer.nl', port=443): Max retries exceeded with url: /OData/v4/2.0/Document?%24filter=Verwijderd+eq+false+and+%28contains%28Titel%2C%27wallet%27%29+or+contains%28Onderwerp%2C%27wallet%27%29+or+contains%28Titel%2C%27Wall",
    "gevonden": 40,
    "relevant": 40,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
    "laatst_succes": "2026-12-21T11:58:43Z"
   },
   {
@@ -575,8 +575,8 @@
    "gevonden": 40,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "eerste-kamer-ebw",
@@ -593,8 +593,8 @@
    "gevonden": 0,
    "relevant": 0,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "nl-wallet",
@@ -611,8 +611,8 @@
    "gevonden": 10,
    "relevant": 10,
    "nieuw": 0,
-   "laatst_gecontroleerd": "2026-12-21T11:58:43Z",
-   "laatst_succes": "2026-12-21T11:58:43Z"
+   "laatst_gecontroleerd": "2026-12-22T11:45:50Z",
+   "laatst_succes": "2026-12-22T11:45:50Z"
   },
   {
    "id": "biometric-update",

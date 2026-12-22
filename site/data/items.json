@@ -1,6 +1,49 @@
 {
- "generated": "2026-12-21T11:58:43Z",
+ "generated": "2026-12-22T11:45:50Z",
  "items": [
+  {
+   "id": "665da8b27efa86ee",
+   "title": "Information on the locations and signing certificates of the lists of catalogues established pursuant to Article 7 and Article 8 of Commission Implementing Regulation (EU) 2025/1569, of the lists concerning the European Digital Identity Wallet ecosystem established pursuant to Article 5 of Commission Implementing Regulation (EU) 2024/2980 and pursuant to Article 5d(3) of Regulation (EU) No 910/2014, and of the list of providers of electronic attestations of attributes issued by or on behalf of a public sector body responsible for an authentic source established pursuant to Article 6 of Commission Implementing Regulation (EU) 2025/1569",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:52026XC06667",
+   "summary": "",
+   "published": "2026-12-22",
+   "source": "eurlex-titels",
+   "source_name": "EUR-Lex – documenten over wallets",
+   "category": "eu-wetgeving",
+   "topics": [
+    "ebw",
+    "eudi"
+   ],
+   "topic_hits": {
+    "eudi": [
+     "910/2014",
+     "attestations of attributes",
+     "Digital Identity Wallet",
+     "European Digital Identity",
+     "Identity Wallet"
+    ]
+   },
+   "moza": [
+    {
+     "thema": "gegevens",
+     "termen": [
+      "attestations",
+      "certificates"
+     ]
+    },
+    {
+     "thema": "verplichtingen",
+     "termen": [
+      "Implementing Regulation",
+      "public sector body"
+     ]
+    }
+   ],
+   "moza_level": "hoog",
+   "score": 10,
+   "first_seen": "2026-12-22T11:45:50Z",
+   "date": "2026-12-22"
+  },
   {
    "id": "fb373f87d9e1c3f5",
    "title": "Brief regering: Europese Digitale Identiteit (EDI) stelsel",
